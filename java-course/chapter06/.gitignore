@@ -1,0 +1,9 @@
+# 项目排除路径
+/out/### Example user template template
+### Example user template
+
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
